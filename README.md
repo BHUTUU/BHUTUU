@@ -13,9 +13,9 @@
 
 🎯 I’m passionate about bridging the gap between **engineering** and **automation**, developing tools to simplify manual processes. My work spans CAD automation, full-stack web development, and exploring machine learning applications.
 
-- 🔭 Currently working on: [AutoCAD Ploting automation](https://github.com/BHUTUU/plotDwg)
+- 🔭 Currently working on: [AcadCombinedPluginsSetup](https://github.com/BHUTUU/AcadCombinedPluginsSetup)
 - 🤝 Open to collaborating on: [AutoCAD automation library](https://github.com/BHUTUU/AutocadWork)
-- 🌱 Learning: C#, ActiveARX C++, AutoCAD API, LISP, Substation Technicals
+- 🌱 Learning: C#, ActiveARX C++, AutoCAD API, LISP, Substation, Transmission & Distribution design.
 - 📬 Reach me at: **suman.bhutuu@gmail.com**
 - 📝 Regular posts: [LinkedIn](https://www.linkedin.com/in/bhutuu/)
 - 🌐 Portfolio: [https://bhutuu.github.io](https://bhutuu.github.io/cv)
