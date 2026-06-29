@@ -15,7 +15,7 @@
 
 - 🔭 Currently working on: [AcadCombinedPluginsSetup](https://github.com/BHUTUU/AcadCombinedPluginsSetup)
 - 🤝 Open to collaborating on: [AutoCAD automation library](https://github.com/BHUTUU/AutocadWork)
-- 🌱 Learning: C#, ActiveARX C++, AutoCAD API, LISP, Substation, Transmission & Distribution design.
+- 🌱 Learning: C#, ObjectARX C++, AutoCAD API, LISP, Substation, Transmission & Distribution design.
 - 📬 Reach me at: **suman.bhutuu@gmail.com**
 - 📝 Regular posts: [LinkedIn](https://www.linkedin.com/in/bhutuu/)
 - 🌐 Portfolio: [https://bhutuu.github.io](https://bhutuu.github.io/cv)
