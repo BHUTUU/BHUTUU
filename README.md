@@ -1,62 +1,96 @@
 <h1 align="center">Hi 👋, I'm Suman Kumar</h1>
-<h3 align="center">Electrical Engineer | T&D and Infra design | Automation & ML Enthusiast | India</h3>
+
+<h3 align="center">
+Electrical Engineer • AutoCAD Developer • Automation Enthusiast • India 🇮🇳
+</h3>
 
 <p align="center">
   <a href="https://github.com/BHUTUU">
-    <img src="https://komarev.com/ghpvc/?username=bhutuu&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=BHUTUU&style=flat-square&color=blue" />
   </a>
 </p>
 
----
-
-### 🚀 About Me
-
-🎯 I’m passionate about bridging the gap between **engineering** and **automation**, developing tools to simplify manual processes. My work spans CAD automation, full-stack web development, and exploring machine learning applications.
-
-- 🔭 Currently working on: [AcadCombinedPluginsSetup](https://github.com/BHUTUU/AcadCombinedPluginsSetup)
-- 🤝 Open to collaborating on: [AutoCAD automation library](https://github.com/BHUTUU/AutocadWork)
-- 🌱 Learning: C#, ObjectARX C++, AutoCAD API, LISP, Substation, Transmission & Distribution design.
-- 📬 Reach me at: **suman.bhutuu@gmail.com**
-- 📝 Regular posts: [LinkedIn](https://www.linkedin.com/in/bhutuu/)
-- 🌐 Portfolio: [https://bhutuu.github.io](https://bhutuu.github.io/cv)
+<p align="center">
+  Passionate about building tools that automate engineering workflows,<br>
+  simplify CAD tasks, and bridge the gap between infrastructure and software.
+</p>
 
 ---
 
-### 🔗 Connect with Me
+## 🚀 Currently
+
+- 🔭 **Working on:** [AcadCombinedPluginsSetup](https://github.com/BHUTUU/AcadCombinedPluginsSetup)
+- 🌱 **Learning:** C#, ObjectARX C++, AutoCAD API, LISP, ML
+- 🤝 **Interested in:** AutoCAD Plugins • Engineering Automation • Desktop Development
+- 📫 **Email:** **suman.bhutuu@gmail.com**
+- 🌐 **Portfolio:** https://bhutuu.github.io/cv
+- 💼 **LinkedIn:** https://linkedin.com/in/bhutuu
+
+---
+
+## 🌐 Connect
 
 <p align="left">
-  <a href="https://linkedin.com/in/bhutuu" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/suman_cubezy" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
+<a href="https://linkedin.com/in/bhutuu"><img src="https://skillicons.dev/icons?i=linkedin"/></a>
+<a href="https://instagram.com/suman_cubezy"><img src="https://skillicons.dev/icons?i=instagram"/></a>
+<a href="https://github.com/BHUTUU"><img src="https://skillicons.dev/icons?i=github"/></a>
 </p>
 
 ---
 
-### 🛠️ Languages & Tools
+## 🛠 Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=bash,python,c,cpp,cs,html,css,js,ts,nodejs,express,react,angular,mongodb,mysql,postgres,java,spring,dotnet,flask,git,github,linux,arduino,tensorflow,pytorch,matlab,photoshop,autocad" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cs,cpp,c,java,dotnet,nodejs,react,angular,html,css,js,ts,mongodb,mysql,postgres,git,github,linux,arduino,tensorflow,pytorch,bash,matlab,flask,spring&perline=12"/>
 </p>
 
 ---
 
-### 📈 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bhutuu&theme=onedark" alt="Trophies" />
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=BHUTUU&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=BHUTUU&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhutuu&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhutuu&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhutuu&theme=tokyonight" alt="Streak Stats" />
+<img height="170" src="https://streak-stats.demolab.com?user=BHUTUU&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-<a href="https://stardev.io/developers/BHUTUU">
-  <img alt="Check out BHUTUU's profile on stardev.io" src="https://stardev.io/developers/BHUTUU/badge/languages/global.svg" />
-</a>
+## 📈 GitHub Activity
 
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BHUTUU&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BHUTUU&theme=tokyonight"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BHUTUU&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BHUTUU&theme=tokyonight"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=BHUTUU&theme=tokyonight&utcOffset=5.5"/>
+</p>
+
+---
+
+## 📌 Featured Projects
+
+- 🚀 **AcadCombinedPluginsSetup** — AutoCAD plugin installer & updater
+- 🛣 **StreetViewLocate** — Locate Street View directly from AutoCAD
+- 📍 **CoordinateLeader** — Automatic coordinate labeling
+- 📄 **PlotDWG** — Batch PDF plotting utility
+- 📐 **AcadMakeLinetype** — Generate custom AutoCAD linetypes
+
+---
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BHUTUU&theme=tokyo-night&hide_border=true"/>
+</p>
+
+<p align="center">
+<i>"Engineer by profession. Developer by passion."</i>
+</p>
