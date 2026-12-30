@@ -23,7 +23,7 @@ Electrical Engineer • AutoCAD Developer • Automation Enthusiast • India �
 - 🌱 **Learning:** C#, ObjectARX C++, AutoCAD API, LISP, ML
 - 🤝 **Interested in:** AutoCAD Plugins • Engineering Automation • Desktop Development
 - 📫 **Email:** **suman.bhutuu@gmail.com**
-- 🌐 **Portfolio:** https://bhutuu.github.io/cv
+- 🌐 **Portfolio:** https://bhutuu.com
 - 💼 **LinkedIn:** https://linkedin.com/in/bhutuu
 
 ---
